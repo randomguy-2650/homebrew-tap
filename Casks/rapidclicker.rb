@@ -13,7 +13,7 @@ cask "rapidclicker" do
 
     postflight_steps do
         system_command "/usr/bin/xattr",
-                       args: ["-cr", "#{appdir}/RapidClicker.app"]
+                       args: ["-cr", "#{config.appdir}/RapidClicker.app"]
     end
 
     zap trash: [
