@@ -11,6 +11,11 @@ cask "rapidclicker" do
 
     app "RapidClicker.app"
 
+    postflight do
+        system_command "/usr/bin/xattr",
+                       args: ["-cr", "#{appdir}/RapidClicker.app"]
+    end
+
     zap trash: [
         "~/Library/Preferences/com.rapidclicker.RapidClicker.plist",
     ]
