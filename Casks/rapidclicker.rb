@@ -12,8 +12,8 @@ cask "rapidclicker" do
     app "RapidClicker.app"
 
     postflight_steps do
-        system_command "/usr/bin/xattr",
-                       args: ["-cr", "#{config.appdir}/RapidClicker.app"]
+        run "/usr/bin/xattr",
+            args: ["-dr", "com.apple.quarantine", "{{appdir}}/RapidClicker.app"]
     end
 
     zap trash: [
