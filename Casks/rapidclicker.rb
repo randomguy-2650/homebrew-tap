@@ -7,11 +7,11 @@ cask "rapidclicker" do
     desc "A high‐performance, lightweight autoclicker designed for Windows and macOS."
     homepage "https://github.com/randomguy-2650/RapidClicker"
 
-    depends_on macos: ">= :sonoma"
+    depends_on macos: :sonoma
 
     app "RapidClicker.app"
 
-    postflight do
+    postflight_steps do
         system_command "/usr/bin/xattr",
                        args: ["-cr", "#{appdir}/RapidClicker.app"]
     end
