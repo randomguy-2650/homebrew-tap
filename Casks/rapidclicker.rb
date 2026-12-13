@@ -4,7 +4,7 @@ cask "rapidclicker" do
 
     url "https://github.com/randomguy-2650/RapidClicker/releases/download/#{version}/RapidClicker-#{version}-macos.dmg"
     name "RapidClicker"
-    desc "RapidClicker is a high‐performance, lightweight autoclicker designed for Windows and macOS."
+    desc "A high‐performance, lightweight autoclicker designed for Windows and macOS."
     homepage "https://github.com/randomguy-2650/RapidClicker"
 
     depends_on macos: ">= :sonoma"
